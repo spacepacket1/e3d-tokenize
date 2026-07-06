@@ -1,0 +1,15 @@
+{
+  "name": "e3d-tokenize",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone CLI scaffold for tokenizing documents as NFTs via e3d wallet mint sessions.",
+  "bin": {
+    "e3d-tokenize": "./bin/e3d-tokenize.js"
+  },
+  "scripts": {
+    "start": "node ./bin/e3d-tokenize.js",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
