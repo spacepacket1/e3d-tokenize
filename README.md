@@ -1,5 +1,7 @@
 # e3d-tokenize
 
+[![test](https://github.com/spacepacket1/e3d-tokenize/actions/workflows/test.yml/badge.svg)](https://github.com/spacepacket1/e3d-tokenize/actions/workflows/test.yml)
+
 `e3d-tokenize` is a standalone CLI for minting supported documents as NFTs through the shared `e3d.ai` wallet mint flow.
 
 It is intentionally narrow. It proves that exact file content existed, unaltered, at a wallet address, at a point in time. It does not prove legal ownership, legal title, truth of the document's claims, authorship, authenticity of the document's contents, or verified identity of the wallet holder. Real-property tokenization is explicitly out of scope: this tool must not be used to imply transfer of ownership for houses, deeds, boats, titles, or other physical assets.
