@@ -22,6 +22,17 @@ Supported inputs in v1:
 
 Unsupported formats such as `.docx`, `.xlsx`, and `.pptx` are rejected before any minting starts.
 
+## Install
+
+Requires Node 20 or later.
+
+```sh
+git clone https://github.com/spacepacket1/e3d-tokenize.git
+cd e3d-tokenize
+npm install
+node bin/e3d-tokenize.js mint <file> --wallet <address> --confirm-public
+```
+
 ## Commands
 
 The CLI command is:
@@ -125,3 +136,7 @@ The following are out of scope for this tool:
 This tool does not inspect, classify, redact, or sanitize your files. If a file is sensitive, secret, private, regulated, or personally identifying, do not mint it unless you are willing for that content to be pinned publicly and permanently.
 
 That responsibility sits entirely with the caller.
+
+## License
+
+[MIT](LICENSE) © 2026 FutCo LLC. Part of the [FutCo](https://futco.ai/projects) open-source ecosystem.
